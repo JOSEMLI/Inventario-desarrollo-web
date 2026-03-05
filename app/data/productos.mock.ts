@@ -14,4 +14,5 @@ export const productosMock: Producto[] = [
     {id:"P-004", nombre:"Batería Automotriz 12V", categoria:"Eléctrico", fabricante:"Varta", precio: 310, stock:12},
     {id:"P-005", nombre:"Filtro de Aire", categoria:"Repuestos", fabricante:"Mann Filter", precio: 48, stock:12},
     {id:"P-006", nombre:"Coolant Verde", categoria:"Refrigerantes", fabricante:"Prestone", precio: 55, stock:12},
+    {id:"P-007", nombre:"Coolant Verde", categoria:"Refrigerantes", fabricante:"Prestones", precio: 56, stock:12},
 ]
