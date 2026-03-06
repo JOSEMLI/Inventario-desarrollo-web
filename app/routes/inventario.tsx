@@ -16,6 +16,7 @@ import criterio6_1 from "../asset/criterio6.1.png"
 import criterio6_2 from "../asset/criterio6.2.png"
 import criterio6_3 from "../asset/criterio6.3.png"
 import criterio6_4 from "../asset/criterio6.4.png"
+import criterio8 from "../asset/criterio8.png"
 
 export default function Inventario() {
     return (
@@ -366,7 +367,7 @@ export default function Inventario() {
             </div>
             <div className="w-[500px] max-w-[100vw] p-4 mx-auto">
                 <img
-                src={criterio1}
+                src={criterio8}
                 alt="React Router"
                 className="block w-full rounded-lg border border-gray-300 dark:border-gray-700"
                 />
